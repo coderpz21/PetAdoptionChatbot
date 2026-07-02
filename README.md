@@ -23,7 +23,7 @@ A simple rule-based chatbot developed using ASP.NET Core MVC (C#).
 
 ## How to Run
 
-1. Open the project in Visual Studio 2022.
+1. Open the project in Visual Studio.
 2. Restore NuGet packages if prompted.
 3. Press F5 or click Run.
 4. Open the website in your browser.
